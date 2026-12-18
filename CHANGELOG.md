@@ -1,5 +1,34 @@
 # Changelog
 
+## 0.1.1 (pre-release)
+
+Memory and CPU
+- JACK runs with a 64-port limit. Its default reserved about 107 MB of shared
+  memory (RAM) for ports norns never creates.
+- softcut's 128 MB of buffers is only resident once something records into it
+  or loads into it. Clearing the buffers now returns the memory.
+- The USB audio router (warp_pipe) no longer starts subprocesses every 3 s
+  while no USB audio device is connected.
+- The session supervisor no longer polls.
+
+Script compatibility
+- 32-bit SuperCollider plugin packs (e.g. the one paracosms installs) are
+  matched to the image's builds by UGen name, not exact file name. Plugins
+  set aside earlier are linked back once a build exists.
+- Added SuperPoll, SuperBinaryOpUGen and Pokey to the image.
+- When a script adds SuperCollider code while norns runs (a first-run setup,
+  for example), the restart prompt appears.
+
+System
+- The studio and warp_pipe mods are always on. The Studio, the ingenue Mods
+  page and SYSTEM > MODS no longer disable them.
+- `levels = lcd` (the default) names the brighter level curve. `oled` still
+  works, and `linear` gives the old look.
+- The restart prompt appears after installs that need a restart: restart now,
+  remind in 10 minutes, or don't ask again.
+- Go helper programs used by catalog scripts are built into the image.
+- SuperCollider start-up failures are diagnosed and fixed automatically.
+
 ## 0.1.0 (pre-release)
 
 First release for NextUI on the TrimUI Brick Pro (and Brick, untested on hardware).
