@@ -1,5 +1,15 @@
 # Changelog
 
+## 0.1.4 (pre-release)
+
+- Params: file params (a script's sample slots) can be set. A opens the
+  sound browser at the param's folder: A picks a sound, X listens first, B
+  goes up a folder or cancels.
+- Library: Installed opens the category grid for just the installed
+  scripts, with a count per category.
+- The Studio's layout is roomier: type is sized for the screen's pixel
+  density, all tabs fit, and the extra hint lines are gone.
+
 ## 0.1.3 (pre-release)
 
 - Connecting a Bluetooth or virtual input device while norns runs no longer
