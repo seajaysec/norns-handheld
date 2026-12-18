@@ -1,5 +1,13 @@
 # Changelog
 
+## 0.1.3 (pre-release)
+
+- Connecting a Bluetooth or virtual input device while norns runs no longer
+  crashes matron. Before, a device with no USB product name gave matron a
+  null name and made it exit.
+- No more "dev_monitor error: no device data" log lines on systems without a
+  udev daemon.
+
 ## 0.1.2 (pre-release)
 
 - SYSTEM > UPDATE no longer downloads the Raspberry Pi release, which can't
