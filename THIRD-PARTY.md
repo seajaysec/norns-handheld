@@ -18,7 +18,8 @@ The pak contains a Debian bookworm (arm64) root filesystem with these components
 | IBufWr | upstream | BSD-3-Clause | https://github.com/tremblap/IBufWr |
 | molly_the_poly | upstream | GPL-3.0 | https://github.com/markwheeler/molly_the_poly |
 | passersby | upstream | GPL-3.0 | https://github.com/markwheeler/passersby |
-| ingenue, warp_pipe, sc-plugins-arm64, studio mod, demo scripts | this release | GPL-3.0 | source bundles on the release |
+| ingenue | this release | MIT | source bundle on the release |
+| warp_pipe, sc-plugins-arm64, studio mod, demo scripts | this release | GPL-3.0 | source bundles on the release |
 | cJSON | bundled | MIT | https://github.com/DaveGamble/cJSON |
 | QR Code generator | bundled | MIT | https://github.com/nayuki/QR-Code-generator |
 | MIDI song library | 40 pieces | Public Domain / CC BY / CC BY-SA (credited in midi/LIBRARY.md) | https://www.mutopiaproject.org |

@@ -1,13 +1,21 @@
 # norns-handheld
 
-[monome norns](https://monome.org/docs/norns/) as a NextUI pak for the TrimUI
-Brick and Brick Pro: real norns (matron, crone, SuperCollider, maiden) with a
-gamepad-first host on top.
+[monome norns](https://monome.org/docs/norns/) for gaming handhelds: real norns
+(matron, crone, SuperCollider, maiden) with a gamepad-first host on top.
 
-**Status: 0.1.0 pre-release.** Tested on a TrimUI Brick Pro. The original Brick
-is supported but untested on hardware.
+- NextUI on the TrimUI Brick / Brick Pro (`Norns.pakz`)
+- PanicOS on the Anbernic RG35XX family, as a PortMaster port (`norns-hh-portmaster.zip`)
 
-## Install
+**Status: 0.1.0 pre-release.** Tested on a TrimUI Brick Pro and an RG35XX Pro
+(PanicOS). The original Brick is supported but untested on hardware.
+
+## Install (PanicOS / PortMaster)
+
+Unzip `norns-hh-portmaster.zip` into `roms/ports`, which gives you `Norns HH.sh` and
+`norns-hh/`, then start **Norns HH** from Ports. PipeWire is paused while norns
+runs and restarted when you quit. Your data lives in `norns-hh/user/`.
+
+## Install (NextUI)
 
 1. Download `Norns.pakz` from the release.
 2. Unzip it at the root of the SD card. That gives you `Tools/tg5040/Norns.pak`.
@@ -50,7 +58,8 @@ Later launches take about 20–30 s.
 
 ## Uninstall
 
-Delete `Tools/tg5040/Norns.pak` and the `/Norns` folder.
+- **NextUI:** delete `Tools/tg5040/Norns.pak` and the `/Norns` folder.
+- **PanicOS:** delete `Norns HH.sh` and `norns-hh/` from `roms/ports`.
 
 ## Known limits
 
