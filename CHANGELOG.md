@@ -1,5 +1,14 @@
 # Changelog
 
+## 0.1.2 (pre-release)
+
+- SYSTEM > UPDATE no longer downloads the Raspberry Pi release, which can't
+  run here. It says that updates come with a new release of this package.
+- SETTINGS > DISPLAY (OLED brightness, contrast and gamma) is removed; the
+  Studio's Look tab sets the screen.
+- USB MIDI, HID and serial devices plugged in after norns starts are detected
+  on systems without a udev daemon. When one runs, norns uses it as before.
+
 ## 0.1.1 (pre-release)
 
 Memory and CPU
