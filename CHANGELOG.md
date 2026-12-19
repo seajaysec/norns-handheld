@@ -1,5 +1,15 @@
 # Changelog
 
+## 0.1.6 (pre-release)
+
+- Knob colours are learned per script and kept. A part takes a control's
+  colour once that control has clearly moved it, and keeps it through
+  redraws, page changes and playheads. Each script's map is saved in
+  `colour-maps/` next to `controls.conf`, so a script looks the same
+  every time it opens.
+- Studio: the right stick changes values (faster the further you push it),
+  and the left stick moves up and down. The D-pad does both, as before.
+
 ## 0.1.5 (pre-release)
 
 - D-pad steps in norns menus move one row again. A K1 key-up could be lost
