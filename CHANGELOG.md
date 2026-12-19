@@ -1,5 +1,13 @@
 # Changelog
 
+## 0.1.5 (pre-release)
+
+- D-pad steps in norns menus move one row again. A K1 key-up could be lost
+  (for example when its button was released during a Menu chord), which left
+  menus in fast-scroll mode, so SELECT moved 6 rows per step.
+- Installing a script now also installs scripts it includes from another
+  script's lib folder. Example: orgnwrms needs wrms.
+
 ## 0.1.4 (pre-release)
 
 - Params: file params (a script's sample slots) can be set. A opens the
