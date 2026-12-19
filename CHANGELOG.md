@@ -1,5 +1,15 @@
 # Changelog
 
+## 0.1.7 (pre-release)
+
+- Themes carry through the Studio, the grid, arc and Play views, and the
+  piano keys, using the theme's middle colours, not just its background and
+  text.
+- K1-K3 default to a lighter shade of E1-E3 (one colour family per column),
+  and the E/K chips always show their colour.
+- The control guides in the grid, arc and Play views use the Studio's text
+  size and are readable. Long entries wrap instead of being cut off.
+
 ## 0.1.6 (pre-release)
 
 - Knob colours are learned per script and kept. A part takes a control's
