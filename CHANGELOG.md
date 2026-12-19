@@ -1,5 +1,10 @@
 # Changelog
 
+## 0.1.8 (pre-release)
+
+- Messages in the grid, arc and Play view panels wrap onto a second line
+  instead of being cut off. The Play view's opening message is shorter.
+
 ## 0.1.7 (pre-release)
 
 - Themes carry through the Studio, the grid, arc and Play views, and the
