@@ -1,5 +1,10 @@
 # Changelog
 
+## 0.1.9 (pre-release)
+
+- Play: at most 8 notes sound at once. A new note releases the oldest, so
+  stacked or latched chords can't pile up voices until the audio breaks up.
+
 ## 0.1.8 (pre-release)
 
 - Messages in the grid, arc and Play view panels wrap onto a second line
