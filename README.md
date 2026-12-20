@@ -6,7 +6,7 @@
 - NextUI on the TrimUI Brick / Brick Pro (`Norns.pakz`)
 - PanicOS on the Anbernic RG35XX family, as a PortMaster port (`norns-hh-portmaster.zip`)
 
-**Status: 0.1.0 pre-release.** Tested on a TrimUI Brick Pro and an RG35XX Pro
+**Status: 0.1.9 pre-release.** Tested on a TrimUI Brick Pro and an RG35XX Pro
 (PanicOS). The original Brick is supported but untested on hardware.
 
 ## Install (PanicOS / PortMaster)
