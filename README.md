@@ -56,6 +56,22 @@ Later launches take about 20–30 s.
 - **Network:** while norns runs, maiden (:5000) and the Studio's web side (:7777)
   are reachable on your local network without a password, as on a stock norns.
 
+## Scripts and compatibility
+
+The Studio's Library shows the official norns community script set by
+default. Press START on its category grid to add the wider list: public
+scripts on GitHub whose creators have chosen to keep them outside the
+official set. There is no guarantee those are ready to run. Installed shows
+everything on the device, whichever list it came from.
+
+The architecture underneath is different from a Raspberry Pi norns, so
+scripts with external requirements (SuperCollider plugins, helper programs,
+other scripts they depend on) are adjusted when they are installed. This
+healing is meant to be invisible and covers many cases. Because the platform
+is open, some scripts written for the original norns may still not work as
+expected here. Please open an issue to report one. If you find a fix, please
+send a pull request so others can benefit.
+
 ## Uninstall
 
 - **NextUI:** delete `Tools/tg5040/Norns.pak` and the `/Norns` folder.
