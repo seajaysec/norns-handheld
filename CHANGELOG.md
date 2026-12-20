@@ -1,5 +1,14 @@
 # Changelog
 
+## 0.1.10 (pre-release)
+
+- Library: discovery shows the official norns community scripts. START on
+  the category grid adds the wider list (public scripts outside the official
+  set); the first time, a 15-second notice explains what that list is.
+  Installed always shows everything on the device.
+- README: how scripts are adapted at install time, and how to report or fix
+  scripts that don't work.
+
 ## 0.1.9 (pre-release)
 
 - Play: at most 8 notes sound at once. A new note releases the oldest, so
