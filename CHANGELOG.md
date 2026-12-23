@@ -1,5 +1,14 @@
 # Changelog
 
+## 0.1.11 (pre-release)
+
+- norns waits up to 60 seconds for SuperCollider at start-up. The stock
+  12 seconds ran out on a handheld with a large script library, which
+  showed SUPERCOLLIDER FAIL although SuperCollider was starting normally.
+- Installing scripts whose community entry links to a release zip, a branch
+  page or a single file now works (for example ndls, rpls, eels, Eastwind,
+  intervaltrainer).
+
 ## 0.1.10 (pre-release)
 
 - Library: discovery shows the official norns community scripts. START on
