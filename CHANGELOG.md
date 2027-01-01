@@ -1,5 +1,27 @@
 # Changelog
 
+## 0.1.12 (pre-release)
+
+USB instruments and audio interfaces, in and out. Tested on an RG35XX Pro with
+a simulated USB instrument (44.1 kHz, audio both ways and MIDI), not yet with a
+real one.
+
+- USB audio works with devices that only run at 44.1 kHz. They were opened at
+  48 kHz, which failed silently.
+- USB audio starts by itself when a device is plugged in, with or without a
+  script loaded.
+- New Studio > USB page: what is plugged in, sound in and out with their own
+  levels and meters (separate from the speaker volume), MIDI channels, and who
+  sets the tempo. For a device with more than two inputs: pick a pair, or mix
+  them all to stereo.
+- USB MIDI devices plugged in while norns runs are found. Most were missed on
+  systems without udev.
+- USB MIDI devices also play MIDI port 1, where most scripts listen. The
+  handheld's own pad keeps it too.
+- Unplugging a MIDI device while a script uses it no longer crashes norns.
+- A mod that fails to load no longer stops the others from loading.
+- Mods that open files relative to / load.
+
 ## 0.1.11 (pre-release)
 
 - norns waits up to 60 seconds for SuperCollider at start-up. The stock

@@ -6,7 +6,7 @@
 - NextUI on the TrimUI Brick / Brick Pro (`Norns.pakz`)
 - PanicOS on the Anbernic RG35XX family, as a PortMaster port (`norns-hh-portmaster.zip`)
 
-**Status: 0.1.9 pre-release.** Tested on a TrimUI Brick Pro and an RG35XX Pro
+**Status: 0.1.12 pre-release.** Tested on a TrimUI Brick Pro and an RG35XX Pro
 (PanicOS). The original Brick is supported but untested on hardware.
 
 ## Install (PanicOS / PortMaster)
@@ -34,6 +34,8 @@ Later launches take about 20–30 s.
   (norns.community + nornslist), installs, params, modulators, songs, samples,
   pad binds.
 - **Menu + A** goes back to plain norns.
+- **Studio > USB** is for USB instruments and audio interfaces: sound in and out,
+  levels, MIDI channels and tempo.
 - **Power** turns the screen and LEDs off while audio keeps playing.
 
 ### Scripts and samples
@@ -42,6 +44,15 @@ Later launches take about 20–30 s.
 - **Samples:** Studio > Samples shows a QR code and an address for uploading
   files over Wi-Fi. You can also copy files into `/Norns/audio` on the SD card.
 - **maiden:** runs at `http://<device-ip>:5000` while norns is running.
+
+### USB instruments
+
+Plug the instrument in with a USB-C OTG adapter and a USB-A to USB-C cable: the
+handheld has to be the USB host, and a plain USB-C cable may not settle that. On
+the Brick and Brick Pro use the top port. Its sound goes into norns after a few
+seconds and its MIDI works on port 1. Studio > USB shows whether it is seen and
+has the settings. Sending norns' sound to the device is off at first. If the
+device sends its USB input back out, both directions together can howl.
 
 ## What it changes on your device
 
@@ -80,7 +91,9 @@ send a pull request so others can benefit.
 ## Known limits
 
 - The original TrimUI Brick has not been tested on hardware.
-- USB audio interfaces are untested on the device.
+- USB audio and MIDI have been tested on an RG35XX Pro with a simulated
+  instrument, not with a real one, and not yet on a TrimUI.
+- One USB audio device at a time.
 - AirPlay input is not included.
 
 ## License
